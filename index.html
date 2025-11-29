@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="images/logo.jpg">
+
+    <title>Bulbul Hotel</title>
+
+</head>
+<body>
+
+   <!-- NAVBAR START -->
+<header class="navbar">
+    <div class="nav-container">
+
+        <!-- Left Logo + Name -->
+        <div class="nav-left">
+            <img src="images/logo-removebg-preview.png" alt="Bulbul Hotel Logo" class="logo">
+            <h2 class="brand-name">Bulbul Hotel</h2>
+        </div>
+
+        <!-- Middle Menu -->
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#reviews">Review</a>
+            <a href="#contact">Contact</a>
+            <!-- Mobile Book Button (hidden on desktop) -->
+            <a href="#book" class="book-btn mobile-book-btn">Book a Table</a>
+        </nav>
+
+        <!-- Right Button (hidden on mobile) -->
+        <div class="nav-right">
+            <a href="#book" class="book-btn">Book a Table</a>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+    </div>
+</header>
+<!-- NAVBAR END -->
+     <!-- HERO SECTION START -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+        <h1>Welcome to Bulbul<br>Hotel</h1>
+        <p>Authentic Pakistani Cuisine Since 1910</p>
+
+        <div class="hero-buttons">
+            <a href="#book" class="btn-red">Book a Table</a>
+            <a href="#menu" class="btn-outline">View Menu</a>
+        </div>
+    </div>
+
+</section>
+<!-- HERO SECTION END -->
+
+<!-- ABOUT SECTION -->
+<section id="about" class="about-section">
+    <div class="about-container">
+
+        <!-- LEFT TEXT -->
+        <div class="about-left">
+            <h2 class="about-title">About Bulbul Hotel</h2>
+
+            <p class="about-desc">
+                Bulbul Hotel is one of Sahiwal’s most trusted hospitality names, 
+                blending authentic taste, comfort, and premium service for over a century.
+            </p>
+
+            <p class="about-desc">
+                Our chefs prepare traditional Pakistani cuisine using 
+                the finest ingredients <br> and original family recipes.
+            </p>
+
+            <!-- COUNTERS -->
+            <div class="about-stats">
+
+                <div class="stat-box">
+    <h3 class="stat-number counter" data-target="110">0</h3>
+    <p class="stat-label">Years of Legacy</p>
+</div>
+
+<div class="stat-box">
+    <h3 class="stat-number counter" data-target="2200">0</h3>
+    <p class="stat-label">Happy Customers</p>
+</div>
+
+
+            </div>
+        </div>
+
+        <!-- RIGHT IMAGE -->
+        <div class="about-right">
+            <div class="about-img-box">
+                <img src="images/Gemini_Generated_Image_ocz3a8ocz3a8ocz3.png" alt="Bulbul Hotel Food">
+            </div>
+        </div>
+
+    </div>
+    
+</section>
+
+<!-- Menu -->
+<section class="menu-section" id="menu">
+    <div class="menu-container">
+
+        <h2 class="menu-title">Our Menu</h2>
+        <p class="menu-tagline">Where taste meets tradition & quality.</p>
+
+        <!-- CATEGORY BUTTONS -->
+        <div class="menu-tabs">
+            <button class="menu-tab active" data-menu="karahi">Karahi</button>
+            <button class="menu-tab" data-menu="bbq">BBQ</button>
+            <button class="menu-tab" data-menu="rice">Rice</button>
+            <button class="menu-tab" data-menu="deals">Deals</button>
+            <button class="menu-tab view-full" onclick="openFullMenu()">
+    View Full Menu
+</button>
+
+        </div>
+
+        <!-- MENU GRID WRAPPER -->
+        <div class="menu-grids">
+
+            <!-- KARAHI GRID -->
+            <div class="menu-grid show" id="karahi">
+                <div class="menu-item">
+                    <img src="images/menu-karahi.jpg">
+                    <h4>Chicken Karahi</h4>
+                    <p class="price">Rs. 1800</p>
+                </div>
+
+                <div class="menu-item">
+                    <img src="images/mutton krahi.jpg">
+                    <h4>Mutton Karahi</h4>
+                    <p class="price">Rs. 3500</p>
+                </div>
+
+                <div class="menu-item">
+                    <img src="images/beef krhai.jpg">
+                    <h4>Beef Karahi</h4>
+                    <p class="price">Rs. 2200</p>
+                </div>
+
+                <div class="menu-item">
+                    <img src="images/mutton krahi.jpg">
+                    <h4>Mutton Karahi</h4>
+                    <p class="price">Rs. 1800</p>
+                </div>
+
+                <div class="menu-item">
+                    <img src="images/mutton krahi.jpg">
+                    <h4>Green Karahi</h4>
+                    <p class="price">Rs. 1300</p>
+                </div>
+
+                <div class="menu-item">
+                    <img src="images/beef krhai.jpg">
+                    <h4>Desi Karahi</h4>
+                    <p class="price">Rs. 1000</p>
+                </div>
+            </div>
+
+            <!-- BBQ GRID -->
+            <div class="menu-grid" id="bbq">
+                <div class="menu-item"><img src="images/chuken tikka.jpg"><h4>Chicken Tikka</h4><p class="price">Rs. 350</p></div>
+                <div class="menu-item"><img src="images/mlai bbq.jpeg"><h4>Malai Boti</h4><p class="price">Rs. 500</p></div>
+                <div class="menu-item"><img src="images/beef boti.jpeg"><h4>Beef Boti</h4><p class="price">Rs. 650</p></div>
+                <div class="menu-item"><img src="images/chuken tikka.jpg"><h4>Seekh Kabab</h4><p class="price">Rs. 250</p></div>
+                <div class="menu-item"><img src="images/mlai bbq.jpeg"><h4>Grill Platter</h4><p class="price">Rs. 1600</p></div>
+                <div class="menu-item"><img src="images/beef boti.jpeg"><h4>BBQ Wings</h4><p class="price">Rs. 450</p></div>
+            </div>
+
+            <!-- RICE GRID -->
+            <div class="menu-grid" id="rice">
+                <div class="menu-item"><img src="images/chicken rice.jpg"><h4>Biryani</h4><p class="price">Rs. 300</p></div>
+                <div class="menu-item"><img src="images/pulao.jpeg"><h4>Pulao</h4><p class="price">Rs. 350</p></div>
+                <div class="menu-item"><img src="images/chinese rice.jpeg"><h4>Chinese Rice</h4><p class="price">Rs. 500</p></div>
+                <div class="menu-item"><img src="images/chinese rice.jpeg"><h4>Egg Fried Rice</h4><p class="price">Rs. 450</p></div>
+                <div class="menu-item"><img src="images/chicken rice.jpg"><h4>Spicy Rice</h4><p class="price">Rs. 380</p></div>
+                <div class="menu-item"><img src="images/chinese rice.jpeg"><h4>Veg Rice</h4><p class="price">Rs. 280</p></div>
+            </div>
+
+            <!-- DEALS GRID -->
+            <div class="menu-grid" id="deals">
+                <div class="menu-item"><img src="images/deal1.jpeg"><h4>Deal 1</h4><p class="price">Rs. 9999</p></div>
+                <div class="menu-item"><img src="images/deal2.jpeg"><h4>Deal 2</h4><p class="price">Rs. 1299</p></div>
+                <div class="menu-item"><img src="images/deal3.jpeg"><h4>Deal 3</h4><p class="price">Rs. 1699</p></div>
+                <div class="menu-item"><img src="images/deal2.jpeg"><h4>Family Deal</h4><p class="price">Rs. 2499</p></div>
+                <div class="menu-item"><img src="images/deal1.jpeg"><h4>Platter Deal</h4><p class="price">Rs. 1999</p></div>
+                <div class="menu-item"><img src="images/deal3.jpeg"><h4>Budget Deal</h4><p class="price">Rs. 799</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+ <!-- Reviews -->
+<!-- Fade Line Before Section -->
+
+<section class="reviews-section" id="reviews">
+    <h2 class="reviews-title">Customer Reviews</h2>
+
+    <div class="reviews-wrapper">
+
+        <!-- Slider -->
+        <div class="reviews-track" id="reviewsTrack">
+
+            <div class="review-card">
+                <img src="https://i.pravatar.cc/150?img=32">
+                <h3>Ayesha Khan</h3>
+                <div class="stars">★★★★★</div>
+                <p>“The food is outstanding! Best ambiance and taste in Sahiwal.”</p>
+            </div>
+
+            <div class="review-card">
+                <img src="https://i.pravatar.cc/150?img=12">
+                <h3>Usman Raza</h3>
+                <div class="stars">★★★★★</div>
+                <p>“Best biryani ever! Fast service and amazing staff.”</p>
+            </div>
+
+            <div class="review-card">
+                <img src="https://i.pravatar.cc/150?img=45">
+                <h3>Sarah Malik</h3>
+                <div class="stars">★★★★☆</div>
+                <p>“Amazing vibes and delicious food. Highly recommended.”</p>
+            </div>
+
+            <div class="review-card">
+                <img src="https://i.pravatar.cc/150?img=5">
+                <h3>Hamza Ali</h3>
+                <div class="stars">★★★★★</div>
+                <p>“Family-friendly and authentic food experience!”</p>
+            </div>
+
+            <div class="review-card">
+                <img src="https://i.pravatar.cc/150?img=18">
+                <h3>Maria Shakeel</h3>
+                <div class="stars">★★★★★</div>
+                <p>“Loved the chicken handi! So creamy and flavorful.”</p>
+            </div>
+
+            <div class="review-card">
+                <img src="https://i.pravatar.cc/150?img=47">
+                <h3>Adeel Hussain</h3>
+                <div class="stars">★★★★☆</div>
+                <p>“Nice place for families. Food was excellent.”</p>
+            </div>
+             <div class="review-card">
+                <img src="https://i.pravatar.cc/150?img=32">
+                <h3>Ayesha Khan</h3>
+                <div class="stars">★★★★★</div>
+                <p>“The food is outstanding! Best ambiance and taste in Sahiwal.”</p>
+            </div>
+             <div class="review-card">
+                <img src="https://i.pravatar.cc/150?img=32">
+                <h3>Ayesha Khan</h3>
+                <div class="stars">★★★★★</div>
+                <p>“The food is outstanding! Best ambiance and taste in Sahiwal.”</p>
+            </div>
+             <div class="review-card">
+                <img src="https://i.pravatar.cc/150?img=32">
+                <h3>Ayesha Khan</h3>
+                <div class="stars">★★★★★</div>
+                <p>“The food is outstanding! Best ambiance and taste in Sahiwal.”</p>
+            </div>
+            <div class="review-card">
+                <img src="https://i.pravatar.cc/150?img=18">
+                <h3>Maria Shakeel</h3>
+                <div class="stars">★★★★★</div>
+                <p>“Loved the chicken handi! So creamy and flavorful.”</p>
+            </div>
+            <div class="review-card">
+                <img src="https://i.pravatar.cc/150?img=18">
+                <h3>Maria Shakeel</h3>
+                <div class="stars">★★★★★</div>
+                <p>“Loved the chicken handi! So creamy and flavorful.”</p>
+            </div>
+            <div class="review-card">
+                <img src="https://i.pravatar.cc/150?img=18">
+                <h3>Maria Shakeel</h3>
+                <div class="stars">★★★★★</div>
+                <p>“Loved the chicken handi! So creamy and flavorful.”</p>
+            </div>
+
+        </div>
+
+        <!-- Arrows -->
+        <div class="arrow-btn left" id="leftArrow">❮</div>
+        <div class="arrow-btn right" id="rightArrow">❯</div>
+
+        <!-- Dots -->
+       <div class="review-dots">
+    <span class="dot active-dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+</div>
+
+
+    </div>
+</section>
+
+<!-- BOOK A TABLE SECTION -->
+<!-- RESERVATION SECTION -->
+<section id="book" class="reservation-section">
+    <div class="reservation-container">
+
+        <!-- LEFT VIDEO -->
+        <div class="reservation-video">
+            <video id="autoVideo" src="images/video1.mp4" muted playsinline></video>
+        </div>
+
+        <!-- RIGHT FORM -->
+        <div class="reservation-form-box">
+            <h3 class="small-title">Reservation</h3>
+            <h2 class="form-title">Book A Table Online</h2>
+
+            <form id="reserveForm" class="reservation-form">
+                
+                <div class="form-row">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                    <input type="email" id="email" placeholder="Your Email"required>
+                </div>
+
+                <div class="form-row">
+                    <input type="datetime-local" id="datetime" required>
+                    <select id="people" required>
+                        <option value="">No Of People</option>
+                        <option>1 Person</option>
+                        <option>2 People</option>
+                        <option>3 People</option>
+                        <option>4 People</option>
+                    </select>
+                </div>
+
+                <textarea id="message" placeholder="Special Request"></textarea>
+
+                <button type="submit" class="book-btn2">BOOK NOW</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-----contact------>
+<section class="contact-section" id="contact">
+
+    <div class="contact-info-box">
+        <h2>Contact Us</h2>
+
+        <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+                <h4>Location</h4>
+                <p>Sahiwal, Punjab, Pakistan</p>
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <div>
+                <h4>Phone</h4>
+                <p>+92 300 1234567</p>
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <i class="fas fa-clock"></i>
+            <div>
+                <h4>Opening Hours</h4>
+                <p>Mon – Sun: 11:00 AM – 11:00 PM</p>
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+                <h4>Email</h4>
+                <p>contact@bulbulhotel.com</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="contact-map">
+        <iframe 
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14126.262614104139!2d73.1170446!3d30.6531817!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3922b7c123226b53%3A0x16d26960d9b4fb77!2sBulbul%20Hotel%20pakpattan%20chowk!5e0!3m2!1sen!2s!4v1732577777777!5m2!1sen!2s" 
+  width="100%" 
+  height="100%" 
+  style="border:0;" 
+  allowfullscreen="" 
+  loading="lazy" 
+  referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+
+
+    </div>
+
+</section>
+
+
+ <!-- Footer -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1 -->
+    <div class="footer-col">
+      <h3>Company</h3>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+        <li><a href="#book">Reservation</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Condition</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="footer-col">
+      <h3>Contact</h3>
+      <ul class="contact-list">
+        <li><i class="fa-solid fa-location-dot"></i> 123 Street, New York, USA</li>
+        <li><i class="fa-solid fa-phone"></i> +012 345 67890</li>
+        <li><i class="fa-solid fa-envelope"></i> info@example.com</li>
+      </ul>
+
+      <div class="social-icons">
+        <i class="fab fa-facebook-f"></i>
+        <i class="fab fa-twitter"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-linkedin-in"></i>
+      </div>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-col">
+      <h3>Opening</h3>
+      <p>Monday - Saturday</p>
+      <p>09AM - 09PM</p>
+      <br />
+      <p>Sunday</p>
+      <p>10AM - 08PM</p>
+    </div>
+
+    <!-- Column 4 -->
+    <div class="footer-col">
+      <h3>Newsletter</h3>
+      <p>Dolor amet sit justo amet elitr clita ipsum elitr est.</p>
+
+      <div class="newsletter-box">
+        <input type="email" placeholder="Your email">
+        <button>SIGNUP</button>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© Bulbul Hotel. All Rights Reserved. Designed By Umair Aslam</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js"></script>
+
+
+<script>
+    // RUN COUNTERS ONLY WHEN IN VIEW
+    const counters = document.querySelectorAll(".counter");
+    let started = false; // prevent repeated animation
+
+    function runCounters() {
+        counters.forEach(counter => {
+            const updateCounter = () => {
+                const target = +counter.getAttribute("data-target");
+                const count = +counter.innerText;
+                const increment = Math.ceil(target / 200);
+
+                if (count < target) {
+                    counter.innerText = count + increment;
+                    setTimeout(updateCounter, 15);
+                } else {
+                    counter.innerText = target + "+";
+                }
+            };
+            updateCounter();
+        });
+    }
+
+    function checkSectionVisible() {
+        const aboutSection = document.querySelector("#about");
+        const sectionTop = aboutSection.getBoundingClientRect().top;
+
+        if (sectionTop < window.innerHeight - 100 && !started) {
+            started = true;
+            runCounters();
+        }
+    }
+
+    window.addEventListener("scroll", checkSectionVisible);
+</script>
+<script>
+let slideIndex = 0;
+const track = document.getElementById("reviewsTrack");
+const dots = document.querySelectorAll(".dot");
+
+const totalSlides = Math.ceil(track.children.length / 3);
+
+function updateSlider() {
+    const cardWidth = document.querySelector(".review-card").offsetWidth + 20; 
+track.style.transform = `translateX(-${slideIndex * cardWidth}px)`;
+
+
+    dots.forEach(d => d.classList.remove("active-dot"));
+    dots[slideIndex].classList.add("active-dot");
+}
+
+document.getElementById("rightArrow").onclick = () => {
+    slideIndex = (slideIndex + 1) % totalSlides;
+    updateSlider();
+};
+
+document.getElementById("leftArrow").onclick = () => {
+    slideIndex = (slideIndex - 1 + totalSlides) % totalSlides;
+    updateSlider();
+};
+
+dots.forEach((d, i) => {
+    d.onclick = () => {
+        slideIndex = i;
+        updateSlider();
+    };
+});
+</script>
+
+<script>
+    // AUTO PLAY VIDEO ON SCROLL INTO VIEW
+    const video = document.getElementById("autoVideo");
+
+    window.addEventListener("scroll", () => {
+        const rect = video.getBoundingClientRect();
+
+        // When video enters screen
+        if (rect.top < window.innerHeight && rect.bottom > 0) {
+            video.play();
+        } else {
+            video.pause();
+        }
+    });
+
+    // FORM DATA SEND 
+    document.getElementById("reserveForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const form = this;
+    const button = document.querySelector(".book-btn2");
+
+    let name = document.getElementById("name").value.trim();
+    let email = document.getElementById("email").value.trim();
+    let datetime = document.getElementById("datetime").value.trim();
+    let people = document.getElementById("people").value.trim();
+    let message = document.getElementById("message").value.trim();
+
+    // validation (native bubble)
+    if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+    }
+
+    // Change button to loading state
+    button.disabled = true;
+    button.style.backgroundColor = "red";
+    button.innerText = "Sending...";
+
+    // Data to send
+    let data = {
+        name,
+        email,
+        datetime,
+        people,
+        message
+    };
+
+    let apiURL = "https://script.google.com/macros/s/AKfycbxkHb7H-GFbCSVq8dZn7FpHgEjmBLWncf7rR5O208YnVamcH5ufWpseue1KB5Gbv06l/exec";
+
+    fetch(apiURL, {
+        method: "POST",
+        body: JSON.stringify(data)
+    })
+    .then(res => res.json())
+    .then(response => {
+        if (response.status === "SUCCESS") {
+
+            // Success state
+            button.style.backgroundColor = "green";
+            button.innerText = "Table Booked Successfully!";
+
+            // Reset the form
+            form.reset();
+
+            // After 3 seconds, restore the button
+            setTimeout(() => {
+                button.disabled = false;
+                button.style.backgroundColor = "";
+                button.innerText = "BOOK NOW";
+            }, 1000);
+        }
+    })
+    .catch(err => {
+        console.error("Error:", err);
+        button.disabled = false;
+        button.style.backgroundColor = "red";
+        button.innerText = "Failed! Try Again";
+    });
+});
+
+   
+</script>
+
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener("click", function(e) {
+    e.preventDefault();
+    document.querySelector(this.getAttribute("href"))
+      .scrollIntoView({ behavior: "smooth" });
+  });
+});
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const sections = document.querySelectorAll("section");
+    const navLinks = document.querySelectorAll(".nav-links a");
+
+    function activateMenu() {
+        let currentSection = "";
+
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop - 120; 
+            if (scrollY >= sectionTop) {
+                currentSection = section.getAttribute("id");
+            }
+        });
+
+        navLinks.forEach(link => {
+            link.classList.remove("active");
+            if (link.getAttribute("href") === "#" + currentSection) {
+                link.classList.add("active");
+            }
+        });
+    }
+
+    window.addEventListener("scroll", activateMenu);
+});
+</script>
+
+<script>
+  function openFullMenu() {
+    // PDF open in new tab
+    window.open('menu.pdf', '_blank');
+
+    // --- Force reset tabs ----
+    const tabs = document.querySelectorAll('.menu-tab');
+    tabs.forEach(t => t.classList.remove('active'));
+
+    // Karahi tab ko active karo
+    const karahiTab = document.querySelector('[data-menu="karahi"]');
+    karahiTab.classList.add('active');
+
+    // --- Reset grids ----
+    const grids = document.querySelectorAll('.menu-grid');
+    grids.forEach(g => g.classList.remove('show'));
+
+    // Karahi grid show karo
+    document.getElementById('karahi').classList.add('show');
+}
+
+
+const tabs = document.querySelectorAll(".menu-tab");
+const grids = document.querySelectorAll(".menu-grid");
+
+tabs.forEach(tab => {
+    tab.addEventListener("click", () => {
+
+        tabs.forEach(t => t.classList.remove("active"));
+        tab.classList.add("active");
+
+        grids.forEach(g => g.classList.remove("show"));
+        document.getElementById(tab.dataset.menu).classList.add("show");
+
+    });
+});
+
+
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const aboutContainer = document.querySelector(".about-container");
+    const aboutLeft      = document.querySelector(".about-left");
+    const aboutRight     = document.querySelector(".about-right");
+
+    function animateAbout() {
+        let position = aboutContainer.getBoundingClientRect().top;
+        let screenPos = window.innerHeight - 150;
+
+        if (position < screenPos) {
+            aboutContainer.classList.add("show");
+            aboutLeft.classList.add("show");
+            aboutRight.classList.add("show");
+        }
+    }
+
+    window.addEventListener("scroll", animateAbout);
+});
+</script>
+<script>
+// ==== DEFAULT ACTIVE ON PAGE LOAD ====
+document.querySelector('.nav-links a[href="#home"]').classList.add("active");
+
+let sections = document.querySelectorAll("section");
+let navItems = document.querySelectorAll(".nav-links a");
+
+window.addEventListener("scroll", () => {
+    let top = window.scrollY;
+
+    sections.forEach(sec => {
+        let offset = sec.offsetTop - 150;
+        let height = sec.offsetHeight;
+        let id = sec.getAttribute("id");
+
+        if (top >= offset && top < offset + height) {
+            navLinks.forEach(link => link.classList.remove("active"));
+            document
+                .querySelector('.nav-links a[href="#' + id + '"]')
+                ?.classList.add("active");
+        }
+    });
+});
+</script>
+
+<script>
+// Mobile Menu Toggle
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+
+menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+    menuToggle.classList.toggle('active');
+});
+
+// Close menu when clicking on a link
+document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        menuToggle.classList.remove('active');
+    });
+});
+
+// Close menu when clicking outside
+document.addEventListener('click', (e) => {
+    if (!navLinks.contains(e.target) && !menuToggle.contains(e.target)) {
+        navLinks.classList.remove('active');
+        menuToggle.classList.remove('active');
+    }
+});
+</script>
+<script>
+    // some animations 
+  /* ===================================== */
+/* SCROLL ANIMATIONS - JAVASCRIPT */
+/* ===================================== */
+
+// Intersection Observer for scroll animations
+const observerOptions = {
+    threshold: 0.15, // Trigger when 15% of element is visible
+    rootMargin: '0px 0px -50px 0px' // Trigger slightly before element enters viewport
+};
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('animate');
+            // Optional: Stop observing after animation (performance boost)
+            // observer.unobserve(entry.target);
+        }
+    });
+}, observerOptions);
+
+// Function to observe elements
+function observeElements(selector) {
+    const elements = document.querySelectorAll(selector);
+    elements.forEach(el => observer.observe(el));
+}
+
+// Wait for DOM to load
+document.addEventListener('DOMContentLoaded', () => {
+    
+    // ABOUT SECTION
+    observeElements('.about-title');
+    observeElements('.about-desc');
+    observeElements('.about-stats');
+    observeElements('.stat-box');
+    observeElements('.about-img-box');
+    
+    // MENU SECTION
+    observeElements('.menu-title');
+    observeElements('.menu-tagline');
+    observeElements('.menu-tabs');
+    observeElements('.menu-item');
+    
+    // REVIEWS SECTION
+    observeElements('.reviews-title');
+    observeElements('.review-card');
+    observeElements('.arrow-btn');
+    observeElements('.review-dots');
+    
+    // BOOK TABLE SECTION
+    observeElements('.reservation-video video');
+    observeElements('.small-title');
+    observeElements('.form-title');
+    observeElements('.reservation-form');
+    observeElements('.form-row');
+    observeElements('.reservation-form textarea');
+    observeElements('.book-btn2');
+    
+    // CONTACT SECTION
+    observeElements('.contact-info-box');
+    observeElements('.contact-map');
+    observeElements('.contact-item');
+    
+    // FOOTER
+    observeElements('.footer-col');
+    observeElements('.footer-bottom');
+    
+    // COUNTER ANIMATION FOR STATS (About Section)
+    animateCounters();
+    
+});
+
+/* ===================================== */
+/* COUNTER ANIMATION FOR STATS */
+/* ===================================== */
+
+function animateCounters() {
+    const counters = document.querySelectorAll('.counter');
+    
+    const counterObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting && !entry.target.classList.contains('counted')) {
+                const counter = entry.target;
+                const target = parseInt(counter.getAttribute('data-target'));
+                const duration = 2000; // 2 seconds
+                const increment = target / (duration / 16); // 60 FPS
+                let current = 0;
+                
+                counter.classList.add('counted');
+                
+                const updateCounter = () => {
+                    current += increment;
+                    if (current < target) {
+                        counter.textContent = Math.floor(current);
+                        requestAnimationFrame(updateCounter);
+                    } else {
+                        counter.textContent = target;
+                    }
+                };
+                
+                updateCounter();
+            }
+        });
+    }, { threshold: 0.5 });
+    
+    counters.forEach(counter => counterObserver.observe(counter));
+}
+
+/* ===================================== */
+/* OPTIONAL: Re-animate on scroll up */
+/* ===================================== */
+
+// Uncomment below if you want elements to re-animate when scrolling up
+
+/*
+const observerRepeating = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('animate');
+        } else {
+            entry.target.classList.remove('animate');
+        }
+    });
+}, observerOptions);
+
+// Replace observer with observerRepeating in observeElements calls
+*/
+</script>
+
+</body>
+</html>
